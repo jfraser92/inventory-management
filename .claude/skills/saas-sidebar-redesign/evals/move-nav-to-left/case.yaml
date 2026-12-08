@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: move-nav-to-left
+expected_outcome: |
+  Sidebar replaces top nav with all routes, active highlight works, header controls relocated and still functional, build passes; no large unrelated restyle.
